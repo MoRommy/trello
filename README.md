@@ -1,11 +1,11 @@
 # Temă - Trello
 
-Radulescu Stefan - AAC (anul II)
+Radulescu Stefan - AAC (anul II)\
 Email: stefan.radulescu01@stud.acs.upb.ro
 
 Acesta este o aplicație de tip Trello, care permite utilizatorilor să își organizeze proiectele folosind Board-uri, Liste și Carduri.
 
-**Live Demo:** [https://trello-git-main-stefs-projects-bcaa800e.vercel.app?_vercel_share=4n2vuWAJKejVsMfA6EJFz868tLLreQwE]
+**Live Demo:** https://trello-git-main-stefs-projects-bcaa800e.vercel.app?_vercel_share=4n2vuWAJKejVsMfA6EJFz868tLLreQwE
 
 ## Tehnologii folosite
 
